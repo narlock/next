@@ -37,11 +37,10 @@ A software engineer's workflow and setup is very important when it comes to focu
 
 I use a three screen setup. The focus monitor of my workflow is my ultrawide monitor. This is the primary screen that I use for any task that requires deep work. Whether that be for focused coding sessions or reading/writing documentation, having an ultra wide screen allows me to be focused entirely on what is in front of me. My second monitor is a vertical screen that solely serves the purpose of displaying my instant messaging applications. This allows me to easily see the messages that I receive while I am working, while not losing where I am at on my focus monitor. When I use a laptop, the laptop display is usually used to display my web browser that is opened on a page that describes what I am currently working on. When I need to review any kind of requirement, I can simply look at that screen to obtain details and return right back to whatever is on my focus monitor.
 
-There are three main machines I use for my personal software development, they are as follows:
+There are two main machines I use for my personal software development, they are as follows:
 | Device            | OS              | CPU              | GPU         | RAM  |
 |-------------------|-----------------|------------------|-------------|------|
-| **ThinkPad T14s** | Ubuntu 24.04     | Ryzen 7 PRO 4750U | —           | 16GB |
-| **Legion 5**      | Windows 11   | Ryzen 7 260        | RTX 5060  | 16GB |
+| **Legion 5**      | Ubuntu 26.04 / Windows 11   | Ryzen 7 260        | RTX 5060  | 32GB |
 | **MacBook Pro 14"**     | macOS   | M1 Pro            | —           | 16GB |
 
 
