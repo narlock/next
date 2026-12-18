@@ -6,7 +6,7 @@ import {
   FaAws, 
   FaGitAlt
 } from 'react-icons/fa';
-import { SiSpringboot, SiApachekafka, SiGraphql, SiPython, SiJavascript } from 'react-icons/si';
+import { SiSpringboot, SiApachekafka, SiGraphql, SiPython, SiJavascript, SiTypescript, SiNextdotjs } from 'react-icons/si';
 
 export default function Home() {
   return (
@@ -26,7 +26,7 @@ export default function Home() {
 
         {/* Subtitle */}
         <p className="text-gray-300 mt-4 max-w-2xl text-lg">
-          Software Engineer with a focus on Integration Engineering and Fullstack Development across modern web, cloud, and distributed systems.
+          Software Engineer focusing on Fullstack Development across modern web, cloud, and distributed systems. Driven to make an impact in the world.
         </p>
 
         {/* Social Links */}
@@ -56,7 +56,42 @@ export default function Home() {
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            
+            {/* TypeScript */}
+            <Link href="/projects?tech=JavaScript" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
+              <SiTypescript className="w-10 h-10 md:w-12 md:h-12 text-blue-500" />
+              <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
+                <h3 className="text-white text-base font-semibold">TypeScript</h3>
+                <p className="text-gray-400 text-xs mt-1">Programming Language</p>
+              </div>
+            </Link>
+
+            {/* NextJS */}
+            <Link href="/projects?tech=NextJS" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
+              <SiNextdotjs className="w-10 h-10 md:w-12 md:h-12 text-gray-200" />
+              <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
+                <h3 className="text-white text-base font-semibold">Next.js</h3>
+                <p className="text-gray-400 text-xs mt-1">Framework</p>
+              </div>
+            </Link>
+
+            {/* AWS */}
+            <Link href="/projects?tech=AWS" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
+              <FaAws className="w-10 h-10 md:w-12 md:h-12 text-yellow-500" />
+              <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
+                <h3 className="text-white text-base font-semibold">AWS</h3>
+                <p className="text-gray-400 text-xs mt-1">Cloud Services</p>
+              </div>
+            </Link>
+
+            {/* GraphQL */}
+            <Link href="/projects?tech=GraphQL" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
+              <SiGraphql className="w-10 h-10 md:w-12 md:h-12 text-pink-400" />
+              <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
+                <h3 className="text-white text-base font-semibold">GraphQL</h3>
+                <p className="text-gray-400 text-xs mt-1">Query Language for APIs</p>
+              </div>
+            </Link>
+
             {/* Java */}
             <Link href="/projects?tech=Java" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
               <FaJava className="w-10 h-10 md:w-12 md:h-12 text-orange-400" />
@@ -71,7 +106,7 @@ export default function Home() {
               <SiSpringboot className="w-10 h-10 md:w-12 md:h-12 text-green-400" />
               <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
                 <h3 className="text-white text-base font-semibold">Spring Boot</h3>
-                <p className="text-gray-400 text-xs mt-1">Java Framework</p>
+                <p className="text-gray-400 text-xs mt-1">Framework</p>
               </div>
             </Link>
 
@@ -84,47 +119,11 @@ export default function Home() {
               </div>
             </Link>
 
-            {/* GraphQL */}
-            <Link href="/projects?tech=GraphQL" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
-              <SiGraphql className="w-10 h-10 md:w-12 md:h-12 text-pink-400" />
-              <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
-                <h3 className="text-white text-base font-semibold">GraphQL</h3>
-                <p className="text-gray-400 text-xs mt-1">Query Language for APIs</p>
-              </div>
-            </Link>
-
             {/* Python */}
             <Link href="/projects?tech=Python" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
               <SiPython className="w-10 h-10 md:w-12 md:h-12 text-blue-400" />
               <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
                 <h3 className="text-white text-base font-semibold">Python</h3>
-                <p className="text-gray-400 text-xs mt-1">Programming Language</p>
-              </div>
-            </Link>
-
-            {/* AWS */}
-            <Link href="/projects?tech=AWS" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
-              <FaAws className="w-10 h-10 md:w-12 md:h-12 text-yellow-500" />
-              <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
-                <h3 className="text-white text-base font-semibold">AWS</h3>
-                <p className="text-gray-400 text-xs mt-1">Cloud Services</p>
-              </div>
-            </Link>
-
-            {/* Git */}
-            <Link href="/projects?tech=Git" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
-              <FaGitAlt className="w-10 h-10 md:w-12 md:h-12 text-red-400" />
-              <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
-                <h3 className="text-white text-base font-semibold">Git</h3>
-                <p className="text-gray-400 text-xs mt-1">Version Control</p>
-              </div>
-            </Link>
-
-            {/* JavaScript */}
-            <Link href="/projects?tech=JavaScript" className="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-md p-4 hover:bg-orange-900 hover:scale-105 transition duration-300">
-              <SiJavascript className="w-10 h-10 md:w-12 md:h-12 text-yellow-400" />
-              <div className="flex flex-col items-center md:items-start ml-0 md:ml-4 mt-2 md:mt-0">
-                <h3 className="text-white text-base font-semibold">JavaScript</h3>
                 <p className="text-gray-400 text-xs mt-1">Programming Language</p>
               </div>
             </Link>
